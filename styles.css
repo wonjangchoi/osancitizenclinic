@@ -290,7 +290,12 @@
     .navlinks.open{right:0;}
     .navlinks a{color:var(--ivory)!important;font-size:1.15rem;}
     .navlinks .nav-cta{color:var(--brass-soft)!important;}
-    .burger{display:flex;z-index:130;}
+    .burger{display:flex;position:relative;z-index:130;}
+    /* 메뉴가 열리면 ☰ → ✕ 로 바뀌어 다시 눌러 닫기 */
+    header.nav:has(.navlinks.open) .burger span{background:var(--ivory)!important;}
+    header.nav:has(.navlinks.open) .burger span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+    header.nav:has(.navlinks.open) .burger span:nth-child(2){opacity:0;}
+    header.nav:has(.navlinks.open) .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
   }
   @media (max-width:680px){
     header.nav{padding:16px 22px!important;}
