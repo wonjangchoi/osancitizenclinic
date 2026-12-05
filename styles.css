@@ -207,6 +207,7 @@
     background:linear-gradient(155deg,#3a5a4f,#213e34);
     background-size:cover;background-position:center;position:relative;
   }
+  .manual-photo .img-note{position:absolute;right:10px;bottom:10px;font-size:11px;line-height:1.4;color:rgba(255,255,255,.92);background:rgba(0,0,0,.38);padding:3px 8px;border-radius:4px;letter-spacing:0;pointer-events:none;}
   .manual-photo .ph-note{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.5);font-size:.85rem;letter-spacing:.1em;}
   .manual-body{padding:clamp(48px,7vw,90px);}
   .manual-body h2{margin-bottom:1.4rem;}
