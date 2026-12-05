@@ -9,7 +9,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Serif+KR:wght@400&family=Cinzel:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
 <link rel="stylesheet" href="styles.css" />
@@ -26,7 +26,7 @@
     <a href="#about">병원소개</a>
     <a href="staff.html">의료진</a>
     <a href="treatment.html">진료안내</a>
-    <a href="manual.html">도수치료</a>
+    <a href="manual.html">물리치료</a>
     <a href="iv.html">수액안내</a>
     <a href="equipment.html">장비</a>
     <a href="#visit">오시는길</a>
@@ -39,13 +39,17 @@
 <section class="hero" id="top">
   <!-- [사진] 히어로: 아래 style url() 에 대표 사진 넣기 (또는 상단 주석의 video 예시로 교체)
        예) style="background-image:url('images/hero.jpg')" -->
-  <div class="hero-media" style="/* background-image:url('images/hero.jpg') */"></div>
+  <video class="hero-media" autoplay muted loop playsinline preload="auto" poster="images/hero.jpg">
+    <source src="images/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-shade"></div>
   <div class="hero-inner">
     <span class="eyebrow">Osan Citizen Clinic</span>
     <h1>다시, <span class="brass">편안한</span> 일상으로</h1>
-    <p class="sub">정확한 진료와 1:1 맞춤 치료로<br>통증의 근본 원인을 봅니다.</p>
+    <p class="sub">혈압 · 당뇨는 꾸준히, 통증은 정확하게.<br>오산역 앞 우리 동네 주치의입니다.</p>
     <div class="hero-actions">
-      <a class="btn btn-gold" href="tel:031-378-6402">전화 예약</a>
+      <!-- 네이버 예약: 병원 네이버 예약 전용 주소(booking.naver.com/...)가 따로 있으면 아래 href를 그 주소로 교체 -->
+      <a class="btn btn-gold" href="https://m.place.naver.com/hospital/37213180/booking" target="_blank" rel="noopener">네이버 예약</a>
       <a class="btn btn-ghost" href="#visit">진료시간 · 오시는 길</a>
     </div>
   </div>
@@ -54,38 +58,97 @@
 
 <!-- ═══════════ 인사말 ═══════════ -->
 <section id="about">
-  <div class="wrap" style="max-width:780px;text-align:center;">
+  <div class="wrap about-grid">
+    <!-- 대표원장 사진 -->
+    <div class="about-photo reveal" style="background-image:url('images/doctor.jpg');background-position:center 22%;"></div>
     <div class="about-text reveal">
       <span class="klabel">Greeting</span>
       <h2 class="sec-title">시민이 주인인 병원,<br>오산시민의원입니다</h2>
       <div class="letter" style="margin-top:1.4rem;">
-        <p>오산시민의원은 지역 주민들이 직접 뜻을 모아 세운 오산의료소비자생활협동조합 병원입니다. 병이 오기 전에 건강을 지키는 '주민 주치의'를 지향하며, 과잉진료 없이 최소한의 비용으로 양질의 진료를 제공하고자 합니다.</p>
-        <p>신경외과 · 정형외과를 중심으로 내과 · 이비인후과 · 가정의학과 진료와 함께, 목디스크 · 요통 · 척추측만증 · 오십견을 다루는 물리치료 · 도수치료까지 — 한 분 한 분을 정성껏 돌봐드리겠습니다.</p>
+        <p>신경외과 전문의로서 오산에서 20년 이상 지역 주민들을 진료해 왔습니다. 오랜 임상 경험을 바탕으로 정확하게 진단하고, 늘 편안하고 친절하게 한 분 한 분을 살피겠습니다.</p>
       </div>
       <div class="sign">대표원장 <strong>최진구</strong></div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════ 도수치료 강조 ═══════════ -->
-<section class="manual" id="manual">
-  <div class="manual-photo reveal" style="background-image:url('images/physio.jpg');"></div>
+<!-- ═══════════ 두 갈래 진료 ═══════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="head-block reveal" style="text-align:center;">
+      <span class="klabel">Our Care</span>
+      <h2 class="sec-title">오산시민의원은 이렇게 진료합니다</h2>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <span class="pillar-no">01</span>
+        <h3>만성질환 · 수액 진료</h3>
+        <p>고혈압 · 당뇨병 · 고지혈증을 같은 원장이 정기적으로 보고, 약이 떨어지지 않게 꾸준히 처방합니다. 피로 회복을 위한 수액과 예방접종도 함께합니다.</p>
+        <ul><li>정기 진료와 처방</li><li>영양 · 비타민 수액</li><li>독감 · 폐렴구균 등 예방접종</li></ul>
+      </div>
+      <div class="pillar reveal">
+        <span class="pillar-no">02</span>
+        <h3>통증 진료</h3>
+        <p>목 · 허리 · 어깨 · 무릎 통증을 초음파로 직접 보며 진단하고, 주사와 물리치료로 회복을 돕습니다.</p>
+        <ul><li>초음파 보며 주사</li><li>물리치료 · 체외충격파</li><li>필요한 분께 도수치료</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 조합원 혜택 ═══════════ -->
+<section class="member" id="member">
+  <div class="wrap member-wrap">
+    <div class="member-head reveal">
+      <span class="klabel" style="color:var(--brass-soft)">Member Benefit</span>
+      <h2 class="sec-title">조합원은 수액 · 예방접종을<br>조합원가로</h2>
+      <p>오산시민의원은 주민이 출자해 세운 의료생협 병원입니다. 조합원은 수액과 예방접종 등 비급여 항목을 조합원가로 이용하실 수 있습니다.</p>
+      <a class="btn btn-gold" href="iv.html">전체 가격표 보기</a>
+    </div>
+    <div class="member-prices reveal">
+      <div class="mp"><span class="mp-name">영양수액 (일반)</span><span class="mp-mem">30,000원</span><span class="mp-non">비조합원 50,000원</span></div>
+      <div class="mp"><span class="mp-name">폐렴구균 예방접종 (15가)</span><span class="mp-mem">95,000원</span><span class="mp-non">비조합원 130,000원</span></div>
+      <p class="mp-note">비급여 항목 기준이며, 가격이 바뀐 경우 원내 게시 가격을 따릅니다. 조합원 가입 방법은 접수처에 문의해 주세요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ 만성질환 관리 ═══════════ -->
+<section class="manual manual-rev" id="chronic">
+  <!-- [사진] 만성질환 진료 사진을 images/chronic.jpg 로 저장하면 자동으로 표시됩니다 -->
+  <div class="manual-photo reveal" style="background-image:url('images/chronic.jpg'),linear-gradient(155deg,#3a5a4f,#213e34)"></div>
   <div class="manual-body reveal">
-    <span class="klabel">Manual Therapy</span>
-    <h2 class="sec-title">손끝으로 찾는<br>근본적인 회복</h2>
-    <p class="lead">도수치료는 약이나 기계가 아닌, 치료사의 손으로 몸의 불균형을 직접 바로잡는 치료입니다. 오산시민의원은 1:1 맞춤 도수치료로 통증의 재발까지 관리합니다.</p>
+    <span class="klabel">Chronic Care</span>
+    <h2 class="sec-title">혈압 · 당뇨 · 고지혈증은<br>한 곳에서 꾸준히</h2>
+    <p class="lead">만성질환은 한 번의 진료보다 꾸준한 관리가 중요합니다. 같은 의사가 처음부터 경과를 지켜보며 약과 생활 관리를 함께 챙깁니다.</p>
+    <div class="feat"><span class="fnum">01</span><div><h4>정기 진료와 처방</h4><p>약이 떨어지기 전에 오시면 혈압 · 혈당을 확인하고 필요한 약을 이어서 처방합니다.</p></div></div>
+    <div class="feat"><span class="fnum">02</span><div><h4>올 때마다 같은 원장</h4><p>대표원장 한 명이 모든 환자를 직접 봅니다. 그동안의 경과를 아는 의사가 약을 조절합니다.</p></div></div>
+    <div class="feat"><span class="fnum">03</span><div><h4>검사와 예방접종</h4><p>필요한 검사로 경과를 확인하고, 독감 등 예방접종도 함께 받으실 수 있습니다.</p></div></div>
+    <div class="feat"><span class="fnum">04</span><div><h4>다니기 편한 병원</h4><p>오산역 가까이, 토요일 오후 2시까지 진료, 진료 시간 동안 주차비 지원.</p></div></div>
+  </div>
+</section>
+
+<!-- ═══════════ 진료 강점: 초음파 진단 · 대표원장 직접 진료 ═══════════ -->
+<section class="manual" id="manual">
+  <!-- [사진] 초음파 진료 사진을 images/ultrasound-exam.jpg 로 저장하면 자동으로 바뀝니다 (없으면 physio.jpg 표시) -->
+  <div class="manual-photo reveal" style="background-image:url('images/ultrasound-exam.jpg'),url('images/physio.jpg');"></div>
+  <div class="manual-body reveal">
+    <span class="klabel">Pain Care</span>
+    <h2 class="sec-title">통증은 보면서<br>정확하게</h2>
+    <p class="lead">아픈 곳을 초음파로 직접 보며 정확하게 진단하고, 원인에 맞는 치료로 회복까지 이어갑니다.</p>
     <div class="feat">
       <span class="fnum">01</span>
-      <div><h4>1:1 맞춤 진행</h4><p>정해진 매뉴얼이 아닌, 개인의 체형과 통증 패턴에 맞춘 치료 계획.</p></div>
+      <div><h4>초음파로 보며 정확한 진단</h4><p>관절 · 근육 · 인대를 초음파 화면으로 직접 확인하고, 필요하면 화면을 보며 아픈 부위에 정확히 주사합니다.</p></div>
     </div>
     <div class="feat">
       <span class="fnum">02</span>
-      <div><h4>숙련된 치료사</h4><p>충분한 임상 경험을 갖춘 치료사가 처음부터 끝까지 직접 케어.</p></div>
+      <div><h4>원인에 맞춘 치료</h4><p>진단 결과에 따라 주사 · 물리치료 · 도수치료 중 꼭 필요한 치료를 처방합니다.</p></div>
     </div>
     <div class="feat">
       <span class="fnum">03</span>
-      <div><h4>재발 관리</h4><p>치료 후 자세·생활 습관 가이드까지 더해 통증의 재발을 줄입니다.</p></div>
+      <div><h4>물리치료 · 도수치료까지</h4><p>진료 후 처방에 따라 물리치료와 1:1 도수치료로 회복과 재발 관리까지 이어갑니다.</p></div>
     </div>
+    <a class="pt-link" href="manual.html" style="display:inline-block;margin-top:26px;">치료과정 자세히 보기 →</a>
   </div>
 </section>
 
@@ -97,10 +160,10 @@
       <h2 class="sec-title">믿고 맡길 수 있는 이유</h2>
     </div>
     <div class="diff-grid">
-      <div class="dcard reveal"><div class="di">01</div><h3>정확한 진료</h3><p>증상 뒤의 원인까지 살피는 꼼꼼한 진단.</p></div>
-      <div class="dcard reveal"><div class="di">02</div><h3>1:1 맞춤 치료</h3><p>환자 한 분 한 분에게 맞춘 치료 계획.</p></div>
-      <div class="dcard reveal"><div class="di">03</div><h3>신경외과 전문의</h3><p>신경외과 전문의가 직접 진료하는 전문성.</p></div>
-      <div class="dcard reveal"><div class="di">04</div><h3>편안한 진료 환경</h3><p>회복에 집중할 수 있는 쾌적한 공간.</p></div>
+      <div class="dcard reveal"><div class="di">01</div><h3>20년 이상의 경력</h3><p>오산에서 20년 넘게 지역 주민을 진료해 온 풍부한 임상 경험.</p></div>
+      <div class="dcard reveal"><div class="di">02</div><h3>신경외과 전문의</h3><p>목 · 허리 디스크, 척추 · 신경 질환을 신경외과 전문의가 진료합니다.</p></div>
+      <div class="dcard reveal"><div class="di">03</div><h3>원장 1명이 직접 진료</h3><p>대표원장 한 명이 모든 환자를 직접 봅니다. 올 때마다 의사가 바뀌지 않아, 처음부터 경과까지 같은 의사가 살핍니다.</p></div>
+      <div class="dcard reveal"><div class="di">04</div><h3>주민이 세운 병원</h3><p>오산 주민들이 뜻을 모아 세운 의료생협 병원으로, 과잉진료 없이 꼭 필요한 진료를 합니다.</p></div>
     </div>
   </div>
 </section>
@@ -116,9 +179,9 @@
       <div class="hours-box reveal">
         <h3>진료시간</h3>
         <!-- [수정] 진료시간: 실제 시간으로 바꾸세요 -->
-        <div class="hrow"><span class="day">평일 (월~금)</span><span class="time">09:00 – 18:00</span></div>
-        <div class="hrow"><span class="day">토요일</span><span class="time">09:00 – 14:00</span></div>
-        <div class="hrow"><span class="day">점심시간</span><span class="time">13:00 – 14:00</span></div>
+        <div class="hrow"><span class="day">평일 (월~금)</span><span class="time">09:00 – 18:30</span></div>
+        <div class="hrow"><span class="day">토요일</span><span class="time">09:00 – 14:00 <small style="font-size:.8em;">(점심시간 없음)</small></span></div>
+        <div class="hrow"><span class="day">점심시간 (평일)</span><span class="time">13:00 – 14:00</span></div>
         <div class="hrow off"><span class="day">일요일 · 공휴일</span><span class="time">휴진</span></div>
         <div class="contact-line">
           <span class="kk">Tel</span>
@@ -132,7 +195,16 @@
         </a>
         <div class="addr">
           <span class="klabel">Address</span>
-          경기 오산시 오산로 235 메디타워 (지번: 오산동 875-13) · 우편번호 18137
+          경기 오산시 오산로 235 메디타워 (지번: 오산동 875-13) · 우편번호 18137<br>
+          <span style="color:var(--muted);font-size:.92rem;">오산역 1번 출구에서 약 200m</span>
+        </div>
+        <div class="addr" style="border-left-color:var(--brass);">
+          <span class="klabel" style="color:var(--brass-soft);">Parking</span>
+          <strong style="color:var(--pine);">오산역 환승센터 철도변 공영 노상주차장</strong>에 주차해 주세요.<br>
+          <span style="color:var(--muted);font-size:.92rem;">주차 후 주차증을 받아 오시면 됩니다.</span>
+          <div style="margin-top:12px;">
+            <a class="naver-btn" href="https://map.naver.com/p/search/%EC%98%A4%EC%82%B0%EC%97%AD%20%ED%99%98%EC%8A%B9%EC%84%BC%ED%84%B0%20%EC%B2%A0%EB%8F%84%EB%B3%80%20%EA%B3%B5%EC%98%81%20%EB%85%B8%EC%83%81%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" rel="noopener">주차장 위치 · 길찾기 →</a>
+          </div>
         </div>
         <a class="naver-btn" href="https://map.naver.com/p/entry/place/37213180" target="_blank" rel="noopener">네이버 지도에서 보기 · 길찾기</a>
       </div>
