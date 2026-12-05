@@ -237,6 +237,21 @@
   .hrow .day{color:var(--ink);font-weight:600;}
   .hrow .time{color:var(--muted);font-family:var(--sans);}
   .hrow.off .time{color:#b04a3a;}
+  /* 진료시간 크게 (2026.12) */
+  .hrow{align-items:center;padding:22px 0;}
+  .hrow .day{font-size:1.05rem;font-weight:700;}
+  .hrow .time{font-family:var(--serif-body);color:var(--ink);font-size:1.55rem;letter-spacing:.01em;text-align:right;line-height:1.25;}
+  .hrow .time small{font-family:var(--sans);color:var(--muted);font-size:.8rem!important;display:block;letter-spacing:0;}
+  .hrow.main{padding:26px 0;}
+  .hrow.main .time{font-size:2.5rem;color:var(--pine);}
+  .hrow.off{border-bottom:none;}
+  .hrow.off .time{color:#b04a3a;font-size:1.35rem;}
+  @media (max-width:600px){
+    .hours-box{padding:32px 24px;}
+    .hrow .day{font-size:.95rem;}
+    .hrow .time{font-size:1.25rem;}
+    .hrow.main .time{font-size:1.85rem;}
+  }
   .hnote{margin-top:20px;font-size:.86rem;color:var(--muted);line-height:1.7;}
   .contact-line{display:flex;align-items:baseline;gap:12px;margin-top:26px;padding-top:24px;border-top:1px solid var(--line);}
   .contact-line .kk{font-family:var(--lat);letter-spacing:.2em;font-size:.72rem;text-transform:uppercase;color:var(--brass);}
