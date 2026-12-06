@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210"><rect width="300" height="210" fill="#F1ECE1"/><g stroke="#1E3A32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="60" y="30" width="120" height="150" rx="8" fill="#FFFFFF"/><rect x="95" y="22" width="50" height="18" rx="4" fill="#6E857A"/>
+<polyline points="78,140 100,120 122,128 144,98 162,84" fill="none" stroke="#C8A56E" stroke-width="5"/>
+<line x1="78" y1="70" x2="160" y2="70" stroke-width="4"/><line x1="78" y1="84" x2="130" y2="84" stroke-width="4"/>
+<g transform="rotate(-30 225 120)"><rect x="190" y="104" width="70" height="32" rx="16" fill="#FFFFFF"/><path d="M225 104 h19 a16 16 0 0 1 0 32 h-19 z" fill="#C8A56E" stroke="none"/><rect x="190" y="104" width="70" height="32" rx="16" fill="none"/></g></g></svg>

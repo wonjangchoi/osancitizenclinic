@@ -118,6 +118,13 @@
     .navlinks{justify-self:center;}
     .navlinks a.nav-cta{position:absolute;right:clamp(32px,3.2vw,60px);top:50%;transform:translateY(-50%);}
   }
+  /* 노트북 화면(1200~1599px): 메뉴가 로고 · 예약 버튼과 겹치지 않게 오른쪽 정렬 */
+  @media (min-width:1200px) and (max-width:1599px){
+    header.nav{grid-template-columns:auto 1fr;}
+    .navlinks{justify-self:end;gap:clamp(16px,calc((100vw - 1140px) / 8),30px);}
+    .navlinks a{font-size:.95rem;}
+    .navlinks a.nav-cta{position:static;transform:none;margin-left:8px;}
+  }
 
   /* ═══════════ HERO ═══════════ */
   .hero{position:relative;height:100vh;min-height:620px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
