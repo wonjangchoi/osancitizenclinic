@@ -336,7 +336,7 @@
 .subhero-inner{position:relative;z-index:2;color:var(--ivory);}
 .subhero .eyebrow{color:var(--brass-soft);}
 .subhero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.6vw,3.2rem);margin:.6rem 0 1rem;letter-spacing:-.01em;}
-.subhero p{color:rgba(255,255,255,.82);font-size:1.05rem;font-weight:300;max-width:44ch;margin:0 auto;}
+.subhero p{color:rgba(255,255,255,.82);font-size:1.05rem;font-weight:300;max-width:none;margin:0 auto;text-wrap:balance;}
 .subhero .crumb{margin-top:26px;font-family:var(--lat);letter-spacing:.14em;font-size:.82rem;color:rgba(255,255,255,.6);}
 .subhero .crumb a:hover{color:var(--brass-soft);}
 
