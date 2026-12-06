@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>주사치료 | 오산시민의원</title>
+<meta name="description" content="오산시민의원 초음파 유도 주사치료 — 초음파 화면으로 아픈 관절 · 힘줄 · 인대를 직접 보면서 프롤로 주사와 관절 · 힘줄 주사를 시행합니다." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Serif+KR:wght@400&family=Cinzel:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<link rel="stylesheet" href="styles.css?v=1206e" />
+<style>
+  .inj-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px;}
+  .inj-step{background:#fff;border:1px solid var(--line);border-radius:4px;padding:26px 22px;}
+  .inj-step .n{font-family:var(--lat);color:var(--brass);font-size:1.5rem;display:block;margin-bottom:10px;}
+  .inj-step h4{font-family:var(--serif);color:var(--pine);font-size:1.12rem;margin-bottom:8px;}
+  .inj-step p{color:var(--muted);font-size:.93rem;line-height:1.7;}
+  .inj-types{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
+  .inj-card{background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;box-shadow:0 18px 40px -34px rgba(21,39,32,.4);display:flex;flex-direction:column;}
+  .inj-card .ih{background:var(--pine);color:var(--ivory);padding:22px 28px;}
+  .inj-card .ih .en{font-family:var(--lat);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-soft);display:block;margin-bottom:6px;}
+  .inj-card .ih h3{font-family:var(--serif);font-weight:800;font-size:1.4rem;color:var(--ivory);}
+  .inj-card .ib{padding:24px 28px 28px;flex:1;display:flex;flex-direction:column;}
+  .inj-card .what{font-size:.96rem;color:var(--ink);line-height:1.8;margin-bottom:16px;}
+  .inj-card dl{display:grid;grid-template-columns:92px 1fr;gap:10px 12px;font-size:.93rem;margin-bottom:18px;}
+  .inj-card dt{color:var(--sage);font-weight:700;}
+  .inj-card dd{color:var(--muted);line-height:1.7;}
+  .inj-price{margin-top:auto;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;}
+  .inj-price .lb{font-size:.84rem;color:var(--sage);width:100%;}
+  .inj-price .mem{color:var(--brass);font-weight:700;font-size:1.15rem;}
+  .inj-price .non{color:var(--muted);font-size:.98rem;}
+  .inj-price small{font-size:.78rem;margin-right:4px;font-weight:500;}
+  .inj-caution{max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--line);border-left:4px solid var(--brass);border-radius:4px;padding:28px 32px;}
+  .inj-caution h3{font-family:var(--serif);color:var(--pine);font-size:1.2rem;margin-bottom:14px;}
+  .inj-caution ul{list-style:none;padding:0;margin:0;}
+  .inj-caution li{position:relative;padding-left:16px;color:var(--muted);font-size:.95rem;line-height:1.8;margin-bottom:6px;}
+  .inj-caution li::before{content:"";position:absolute;left:0;top:.8em;width:6px;height:6px;border-radius:50%;background:var(--brass);}
+  @media (max-width:900px){.inj-steps{grid-template-columns:1fr 1fr;}.inj-types{grid-template-columns:1fr;}}
+  @media (max-width:560px){.inj-steps{grid-template-columns:1fr;}.inj-card dl{grid-template-columns:1fr;gap:2px;}.inj-card dd{margin-bottom:8px;}.inj-caution{padding:22px 20px;}}
+</style>
+</head>
+<body>
+
+<!-- ═══════════ NAV ═══════════ -->
+<header class="nav" id="nav">
+  <a class="brand" href="index.html">
+    <img class="logo-mark" src="images/logo.png" alt="오산시민의원 로고" />
+    <span class="brand-name">오산시민의원</span>
+  </a>
+  <nav class="navlinks" id="menu">
+    <a href="index.html#about">병원소개</a>
+    <a href="staff.html">의료진</a>
+    <a href="treatment.html">진료안내</a>
+    <a href="manual.html">물리치료</a>
+    <a href="injection.html">주사치료</a>
+    <a href="iv.html">수액안내</a>
+    <a href="equipment.html">장비</a>
+    <a href="index.html#visit">오시는길</a>
+    <a class="nav-cta" href="tel:031-378-6402">진료예약 031-378-6402</a>
+  </nav>
+  <div class="burger" id="burger" aria-label="메뉴"><span></span><span></span><span></span></div>
+</header>
+
+<!-- ═══════════ 서브 히어로 ═══════════ -->
+<section class="subhero">
+  <div class="subhero-inner">
+    <span class="eyebrow">Injection Therapy</span>
+    <h1>초음파 유도 주사치료</h1>
+    <p>초음파 화면으로 아픈 곳을 직접 보면서, 필요한 자리에 정확히 주사합니다.</p>
+    <div class="crumb"><a href="index.html">홈</a> &nbsp;/&nbsp; 주사치료</div>
+  </div>
+</section>
+
+<!-- ═══════════ ① 이런 분께 권합니다 ═══════════ -->
+<section id="indications">
+  <div class="wrap">
+    <div class="head-block reveal" style="text-align:center;">
+      <span class="klabel">For You</span>
+      <h2 class="sec-title">이런 분께 권합니다</h2>
+    </div>
+    <div class="cond-grid">
+      <div class="cond reveal"><h4>무릎 관절 통증</h4><p>계단을 오르내리거나 오래 걸을 때 무릎이 아프고 붓는 경우.</p></div>
+      <div class="cond reveal"><h4>어깨 통증 · 오십견</h4><p>팔을 들기 어렵거나 밤에 어깨가 아파 잠을 설치는 경우.</p></div>
+      <div class="cond reveal"><h4>팔꿈치 · 손목 통증</h4><p>테니스엘보, 골프엘보, 손목 힘줄 통증처럼 반복 사용으로 생긴 통증.</p></div>
+      <div class="cond reveal"><h4>발목 · 발바닥 통증</h4><p>자주 삐는 발목, 아침 첫걸음에 발바닥이 아픈 경우.</p></div>
+      <div class="cond reveal"><h4>오래된 인대 · 힘줄 통증</h4><p>물리치료와 약으로 잘 낫지 않고 같은 부위가 반복해서 아픈 경우.</p></div>
+      <div class="cond reveal"><h4>목 · 허리 주변 통증</h4><p>목과 허리 주변 근육과 인대가 뭉치고 결리는 통증.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ② 진행 순서 ═══════════ -->
+<section class="visit" id="process">
+  <div class="wrap">
+    <div class="head-block reveal" style="text-align:center;margin-bottom:40px;">
+      <span class="klabel">Process</span>
+      <h2 class="sec-title">주사치료는 이렇게 진행됩니다</h2>
+      <p class="lead" style="margin:1rem auto 0;">원장님이 직접 진료하고, 초음파로 확인한 뒤 주사합니다.</p>
+    </div>
+    <div class="inj-steps">
+      <div class="inj-step reveal"><span class="n">01</span><h4>진료 · 상담</h4><p>아픈 부위와 언제부터 어떻게 아팠는지 자세히 여쭙고 진찰합니다.</p></div>
+      <div class="inj-step reveal"><span class="n">02</span><h4>초음파 확인</h4><p>관절 · 힘줄 · 인대 상태를 초음파 화면으로 직접 확인합니다.</p></div>
+      <div class="inj-step reveal"><span class="n">03</span><h4>초음파 보며 주사</h4><p>화면으로 바늘 위치를 보면서 필요한 자리에 정확히 주사합니다.</p></div>
+      <div class="inj-step reveal"><span class="n">04</span><h4>경과 확인</h4><p>다음 방문 때 통증 변화를 확인하고 추가 치료 여부를 함께 정합니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ③ 주사 종류 ═══════════ -->
+<section id="types">
+  <div class="wrap">
+    <div class="head-block reveal" style="text-align:center;margin-bottom:40px;">
+      <span class="klabel">Injection Types</span>
+      <h2 class="sec-title">주사 종류</h2>
+      <p class="lead" style="margin:1rem auto 0;">어떤 주사가 맞는지는 진료와 초음파 확인 후 원장님과 상담해 정합니다.</p>
+    </div>
+    <div class="inj-types">
+      <div class="inj-card reveal" id="prolo">
+        <div class="ih"><span class="en">Prolotherapy</span><h3>프롤로 주사</h3></div>
+        <div class="ib">
+          <p class="what">약해지거나 손상된 인대 · 힘줄이 붙는 자리에 고농도 포도당 용액을 주사해, 몸이 스스로 회복하는 과정을 돕는 치료입니다.</p>
+          <dl>
+            <dt>주요 성분</dt><dd>고농도 포도당 용액</dd>
+            <dt>이런 경우</dt><dd>오래된 관절 통증, 인대가 느슨해져 자주 삐는 관절, 반복되는 힘줄 통증</dd>
+            <dt>치료 방식</dt><dd>보통 몇 주 간격으로 여러 번 나누어 맞으며, 횟수는 경과를 보며 정합니다.</dd>
+          </dl>
+          <div class="inj-price">
+            <span class="lb">초음파 + 프롤로 주사 (비급여)</span>
+            <span class="mem"><small>조합원</small>30,000원</span>
+            <span class="non"><small>비조합원</small>50,000원</span>
+          </div>
+        </div>
+      </div>
+      <div class="inj-card reveal" id="joint">
+        <div class="ih"><span class="en">Joint &amp; Tendon Injection</span><h3>관절 · 힘줄 주사</h3></div>
+        <div class="ib">
+          <p class="what">염증과 통증이 심한 관절이나 힘줄 주변에 스테로이드와 국소마취제를 함께 주사해, 염증을 가라앉히고 통증을 줄이는 치료입니다.</p>
+          <dl>
+            <dt>주요 성분</dt><dd>스테로이드 + 국소마취제</dd>
+            <dt>이런 경우</dt><dd>붓고 열감이 있는 관절, 오십견, 염증이 심한 힘줄 통증</dd>
+            <dt>치료 방식</dt><dd>스테로이드는 자주 맞으면 좋지 않아, 횟수와 간격을 원장님이 조절합니다.</dd>
+          </dl>
+          <div class="inj-price">
+            <span class="lb">비용은 부위와 건강보험 적용 여부에 따라 달라 진료 시 안내드립니다.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ④ 주의사항 ═══════════ -->
+<section class="visit" id="caution">
+  <div class="wrap">
+    <div class="inj-caution reveal">
+      <h3>주사 전후 알아두실 점</h3>
+      <ul>
+        <li>주사 부위가 며칠간 아프거나 붓고, 멍이 들 수 있습니다. 프롤로 주사는 회복 과정에서 일시적으로 통증이 더 느껴질 수 있습니다.</li>
+        <li>드물게 주사 부위 감염이 생길 수 있습니다. 주사 부위가 점점 더 붓고 빨개지거나 열이 나면 바로 연락해 주세요.</li>
+        <li>스테로이드 주사 후 며칠간 혈당이 오를 수 있어, 당뇨가 있는 분은 진료 시 꼭 말씀해 주세요.</li>
+        <li>혈액을 묽게 하는 약을 드시거나, 약물 알레르기가 있는 분은 주사 전에 알려 주세요.</li>
+        <li>치료 효과와 필요한 횟수는 사람마다 다릅니다.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CTA ═══════════ -->
+<section class="cta-band">
+  <div class="wrap">
+    <span class="klabel" style="color:var(--brass-soft)">Reservation</span>
+    <h2 class="sec-title">통증, 미루지 마세요</h2>
+    <p>전화로 편하게 예약하실 수 있습니다.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="tel:031-378-6402">전화 예약 031-378-6402</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-brand">
+        <img class="logo-mark" src="images/logo.png" alt="오산시민의원 로고" />
+        <span class="brand-name">오산시민의원</span>
+      </div>
+      <p>일반진료 · 물리치료 · 도수치료</p>
+      <p>통증의 근본을 보는 진료로, 다시 편안한 일상을 되찾아 드립니다.</p>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <p><a href="tel:031-378-6402">전화 031-378-6402</a></p>
+      <p>경기 오산시 오산로 235 메디타워</p>
+      <p>우편번호 18137</p>
+    </div>
+    <div>
+      <h5>Reservation</h5>
+      <p>전화로 예약하세요.</p>
+      <div class="foot-btns">
+        <a href="https://map.naver.com/p/entry/place/37213180" target="_blank" rel="noopener">네이버 지도</a>
+        <a href="tel:031-378-6402">전화 예약</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><div class="copy">© 2026 오산시민의원. All rights reserved.</div></div>
+</footer>
+
+<!-- ═══════════ 모바일 하단바 ═══════════ -->
+<nav class="mobar">
+  <a href="tel:031-378-6402">전화</a>
+  <a href="index.html#visit">오시는 길</a>
+  <a class="hi" href="tel:031-378-6402">예약</a>
+</nav>
+
+<script>
+  const nav=document.getElementById('nav');
+  const onScroll=()=>{nav.classList.toggle('solid',window.scrollY>60);};
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+  const burger=document.getElementById('burger'), menu=document.getElementById('menu');
+  burger.addEventListener('click',()=>menu.classList.toggle('open'));
+  document.addEventListener('click',e=>{if(menu.classList.contains('open')&&!menu.contains(e.target)&&!burger.contains(e.target))menu.classList.remove('open');});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.16});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
